@@ -1,6 +1,6 @@
 cask "boxling" do
-  version "0.1.3"
-  sha256 "bcd047ef0767b6fce2fe5fc493ae80e5065f7e6e71740bca275abaa1f96f1c14"
+  version "0.1.4"
+  sha256 "04dabc81d423811a2cec08e3993ece18904481abe9806ffe481503d7045101f0"
 
   url "https://github.com/janpmz/boxling/releases/download/v#{version}/Boxling-#{version}-arm64.pkg"
   name "Boxling"
