@@ -11,4 +11,11 @@ cask "boxling" do
   depends_on macos: :tahoe
 
   pkg "Boxling-#{version}-arm64.pkg"
+
+  # Homebrew runs installer scripts before the pkg. Query the existing Boxling
+  # service as the current user, while it can still report which boxes are up.
+  installer script: {
+    executable: RbConfig.ruby,
+    args:       [Tap.fetch("janpmz/tap").path/"libexec/check-boxling-install.rb"],
+  }
 end
